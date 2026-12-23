@@ -47,8 +47,8 @@ const TEAM_MEMBERS = [
   {
     isLeader: false,
     image: "assets/images/member4.jpg",
-    name_km: "ជា វិសាល",
-    name_en: "Chea Visal",
+    name_km: "ទី សូយ៉ុង",
+    name_en: "Ti SoYong",
     role_km: "សមាជិកទី ៤ — អ្នកបកប្រែ និងត្រួតពិនិត្យគុណភាព",
     role_en: "Member 4 — Bilingual & QA Specialist",
     resp_km: "រៀបចំប្រព័ន្ធបកប្រែភាសាខ្មែរ-អង់គ្លេស គ្រប់គ្រងប្រវត្តិគណនា (History) និងសាកល្បងគ្រប់លក្ខខណ្ឌដើម្បីការពារកំហុស។",
